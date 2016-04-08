@@ -1,4 +1,4 @@
-$view = new view();
+    $view = new view();
 $view->name = 'dashboard_incomplete_2';
 $view->description = '';
 $view->tag = 'default';
