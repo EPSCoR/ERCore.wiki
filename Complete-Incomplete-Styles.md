@@ -3,6 +3,7 @@
 	/* My Content Completed = 'block-block-57'
 	/  My Content Incomplete = 'block-block-56'
 	/  Team Content = 'block-addteamviewblock-teamblocksidebar'
+        /  Of course, your IDs will be different, change as needed.
 	*/
 	
 	#block-addteamviewblock-teamblocksidebar,
