@@ -1,1 +1,0 @@
-Standard Drupal view. Simply import into your install.
